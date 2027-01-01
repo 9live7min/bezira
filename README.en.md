@@ -22,11 +22,23 @@
 </p>
 
 <p align="center">
-  <img src="./docs/assets/bezira-showcase.jpg" width="100%" alt="Bezira Official Showcase — Created 100% Inside Bezira" />
+  <img src="./docs/assets/poster-01-hero.jpg" width="100%" alt="Bezira — AI-Native Local Vector & Procedural Design Studio" />
 </p>
 
 <p align="center">
-  <em>All four launch posters and the stitched showcase above were designed and exported 100% inside Bezira using real editable vector layers.</em>
+  <img src="./docs/assets/poster-02-ai-collab.jpg" width="100%" alt="Bezira — Design With AI" />
+</p>
+
+<p align="center">
+  <img src="./docs/assets/poster-03-nodes-live.jpg" width="100%" alt="Bezira — Create With Nodes & Live Artboard References" />
+</p>
+
+<p align="center">
+  <img src="./docs/assets/poster-04-open-source.jpg" width="100%" alt="Bezira — Open Source Release v0.1.0" />
+</p>
+
+<p align="center">
+  <em>All four launch posters above were designed and exported 100% inside Bezira using real editable vector layers.</em>
 </p>
 
 ---

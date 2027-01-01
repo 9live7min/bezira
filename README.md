@@ -22,11 +22,23 @@
 </p>
 
 <p align="center">
-  <img src="./docs/assets/bezira-showcase.jpg" width="100%" alt="Bezira Official Showcase — Created 100% Inside Bezira" />
+  <img src="./docs/assets/poster-01-hero.jpg" width="100%" alt="Bezira — AI 直改真矢量，精准尽在掌控" />
 </p>
 
 <p align="center">
-  <em>上方整套 4 张宣发海报与实时拼装长图均 100% 在 Bezira 内由 AI 与人工协作直接绘制并导出（全真可编辑矢量图层）。</em>
+  <img src="./docs/assets/poster-02-ai-collab.jpg" width="100%" alt="Bezira — Design With AI · AI 直连画布，所绘皆矢量" />
+</p>
+
+<p align="center">
+  <img src="./docs/assets/poster-03-nodes-live.jpg" width="100%" alt="Bezira — Create With Nodes · 程序化生成，画板实时联动" />
+</p>
+
+<p align="center">
+  <img src="./docs/assets/poster-04-open-source.jpg" width="100%" alt="Bezira — Open Source · 现已开源" />
+</p>
+
+<p align="center">
+  <em>上方 4 张官方宣发海报均 100% 在 Bezira 内由 AI 与人工协作直接绘制并导出（全真可编辑矢量图层）。</em>
 </p>
 
 ---
