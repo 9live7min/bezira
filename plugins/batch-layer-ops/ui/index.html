@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Batch Layer Ops</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 12px; background: #14171f; color: #e2e8f0; }
+      label { display: block; margin: 10px 0 4px; font-size: 12px; color: #94a3b8; }
+      select, input, button { width: 100%; box-sizing: border-box; padding: 6px 8px; border-radius: 4px; border: 1px solid #334155; background: #1e293b; color: #f8fafc; }
+      button { margin-top: 12px; background: #2563eb; border-color: #2563eb; cursor: pointer; font-weight: 600; }
+      .status { margin-top: 10px; font-size: 12px; color: #38bdf8; }
+    </style>
+  </head>
+  <body>
+    <label for="cmd">Operation</label>
+    <select id="cmd">
+      <option value="rename">Batch Rename</option>
+      <option value="number">Sequential Numbering</option>
+      <option value="lock">Lock Layers</option>
+      <option value="opacity">Set Opacity (0.5)</option>
+      <option value="align">Align Left</option>
+    </select>
+    <label for="prefix">Prefix / Base Name</label>
+    <input id="prefix" type="text" value="Item " />
+    <button id="apply">Apply to Selection</button>
+    <div id="status" class="status"></div>
+    <script>
+      document.getElementById('apply').addEventListener('click', function () {
+        var cmd = document.getElementById('cmd').value;
+        var val = document.getElementById('prefix').value;
+        if (window.vectorUi) {
+          window.vectorUi.postMessage(cmd, {
+            command: cmd,
+            prefix: val,
+            baseName: val.trim() || 'Layer',
+            opacity: 0.5,
+            align: 'LEFT'
+          });
+        }
+      });
+      if (window.vectorUi) {
+        window.vectorUi.onMessage(function (msg) {
+          if (msg.type === 'batch-applied') {
+            document.getElementById('status').textContent =
+              'Updated ' + msg.payload.updatedCount + ' layer(s)';
+          }
+        });
+      }
+    </script>
+  </body>
+</html>

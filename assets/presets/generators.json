@@ -1,0 +1,109 @@
+{
+  "version": "1.0.0",
+  "generators": [
+    {
+      "id": "gen-swiss-grid-array",
+      "name": "Swiss Modular Grid",
+      "nameZh": "瑞士模块阵列",
+      "generatorType": "gridArray",
+      "seed": 1968,
+      "params": { "cols": 8, "rows": 8, "shapeKind": "RECTANGLE", "fillRatio": 0.78, "noiseScale": 0.35, "jitter": 0.04 }
+    },
+    {
+      "id": "gen-op-moire-rings",
+      "name": "Optical Moire Interference",
+      "nameZh": "光学莫尔干涉环",
+      "generatorType": "moire",
+      "seed": 2026,
+      "params": { "pattern": "rings", "count": 26, "offset": 36, "angle": 12, "strokeWeight": 1.6 }
+    },
+    {
+      "id": "gen-lissajous-harmonic",
+      "name": "Harmonic Lissajous 3:4",
+      "nameZh": "3:4 谐振利萨如曲线",
+      "generatorType": "lissajous",
+      "seed": 404,
+      "params": { "freqA": 3, "freqB": 4, "delta": 45, "layers": 6, "samples": 220, "strokeWeight": 2 }
+    },
+    {
+      "id": "gen-concentric-optical",
+      "name": "Dashed Optical Rings",
+      "nameZh": "虚线同心圆环",
+      "generatorType": "concentricRings",
+      "seed": 77,
+      "params": { "rings": 16, "minWeight": 1.5, "maxWeight": 7.5, "dashed": true, "centerDrift": 0.12 }
+    },
+    {
+      "id": "gen-voronoi-crystal",
+      "name": "Relaxed Voronoi Mosaic",
+      "nameZh": "松弛泰森多边形晶格",
+      "generatorType": "voronoi",
+      "seed": 512,
+      "params": { "sites": 36, "relaxations": 2, "inset": 0.08, "filled": true }
+    },
+    {
+      "id": "gen-delaunay-poly",
+      "name": "Delaunay Low-Poly Mesh",
+      "nameZh": "德劳内三角剖分",
+      "generatorType": "delaunay",
+      "seed": 640,
+      "params": { "points": 44, "includeCorners": true, "filled": true }
+    },
+    {
+      "id": "gen-faceted-gem",
+      "name": "Faceted Gradient Gem",
+      "nameZh": "晶格分面渐变",
+      "generatorType": "facetedGradient",
+      "seed": 888,
+      "params": { "cols": 8, "rows": 8, "jitter": 0.45 }
+    },
+    {
+      "id": "gen-curl-flow-field",
+      "name": "Curl Noise Flow Field",
+      "nameZh": "旋度噪声粒子流场",
+      "generatorType": "flowField",
+      "seed": 777,
+      "params": { "fieldType": "CURL", "count": 220, "steps": 56, "stepSize": 6, "noiseScale": 0.0045, "turbulence": 0.22, "strokeWeight": 1.5 }
+    },
+    {
+      "id": "gen-fluid-domain-acid",
+      "name": "Fluid Domain Ribbons",
+      "nameZh": "域扭曲流体丝带",
+      "generatorType": "fluidDomain",
+      "seed": 909,
+      "params": { "streams": 14, "warpStrength": 1.8, "steps": 40 }
+    },
+    {
+      "id": "gen-superellipse-star",
+      "name": "Superellipse Starburst",
+      "nameZh": "超椭圆星芒序列",
+      "generatorType": "superellipse",
+      "seed": 333,
+      "params": { "exponent": 0.55, "count": 7, "rotationStep": 10, "filled": false }
+    },
+    {
+      "id": "gen-topo-contour",
+      "name": "Topographic Contour Lines",
+      "nameZh": "地形等高线场",
+      "generatorType": "contourLines",
+      "seed": 1414,
+      "params": { "levels": 14, "resolution": 48, "noiseScale": 2.6, "smooth": true }
+    },
+    {
+      "id": "gen-pulsar-waveform",
+      "name": "Retro Pulsar Waveform",
+      "nameZh": "复古脉冲声波线",
+      "generatorType": "waveform",
+      "seed": 1984,
+      "params": { "lines": 18, "frequency": 3.4, "amplitude": 34, "noiseAmount": 0.55, "samples": 90 }
+    },
+    {
+      "id": "gen-phyllotaxis-bloom",
+      "name": "Golden Angle Phyllotaxis",
+      "nameZh": "黄金角叶序螺旋",
+      "generatorType": "phyllotaxis",
+      "seed": 1618,
+      "params": { "count": 160, "divergenceAngle": 137.507764, "minSize": 4, "maxSize": 18, "shapeKind": "ELLIPSE" }
+    }
+  ]
+}

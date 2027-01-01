@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "artboards": [
+    { "id": "poster-a4", "name": "Poster A4 (96 DPI)", "nameZh": "A4 海报 (96 DPI)", "category": "Print", "width": 794, "height": 1123, "units": "mm", "physicalWidthMm": 210, "physicalHeightMm": 297, "bleedMm": 3 },
+    { "id": "poster-a3", "name": "Poster A3 (96 DPI)", "nameZh": "A3 海报 (96 DPI)", "category": "Print", "width": 1123, "height": 1587, "units": "mm", "physicalWidthMm": 297, "physicalHeightMm": 420, "bleedMm": 3 },
+    { "id": "print-letter", "name": "US Letter (96 DPI)", "nameZh": "US Letter 信纸", "category": "Print", "width": 816, "height": 1056, "units": "in", "physicalWidthIn": 8.5, "physicalHeightIn": 11, "bleedMm": 3 },
+    { "id": "print-business-card", "name": "Business Card (300 DPI)", "nameZh": "名片 90×54mm (300 DPI)", "category": "Print", "width": 1063, "height": 638, "units": "mm", "physicalWidthMm": 90, "physicalHeightMm": 54, "bleedMm": 3 },
+    { "id": "album-3000", "name": "Album Cover (3000×3000)", "nameZh": "音乐专辑封面 3000×3000", "category": "Music & Art", "width": 3000, "height": 3000, "units": "px" },
+    { "id": "social-ig-square", "name": "Instagram Square (1080×1080)", "nameZh": "社交方图 1080×1080", "category": "Social", "width": 1080, "height": 1080, "units": "px" },
+    { "id": "social-story", "name": "Social Story / Reels (1080×1920)", "nameZh": "竖屏快拍 1080×1920", "category": "Social", "width": 1080, "height": 1920, "units": "px" },
+    { "id": "social-banner", "name": "Social Banner / OG (1200×630)", "nameZh": "横幅封面 1200×630", "category": "Social", "width": 1200, "height": 630, "units": "px" },
+    { "id": "mobile-iphone-15-pro", "name": "iPhone 15 Pro (393×852)", "nameZh": "iPhone 15 Pro 移动端", "category": "Mobile UI", "width": 393, "height": 852, "units": "px" },
+    { "id": "mobile-android-compact", "name": "Android Compact (412×915)", "nameZh": "Android 标准移动端", "category": "Mobile UI", "width": 412, "height": 915, "units": "px" },
+    { "id": "desktop-1440", "name": "Desktop 1440×900", "nameZh": "桌面端 1440×900", "category": "Desktop UI", "width": 1440, "height": 900, "units": "px" },
+    { "id": "desktop-1920", "name": "Desktop 1920×1080", "nameZh": "桌面端 1920×1080", "category": "Desktop UI", "width": 1920, "height": 1080, "units": "px" }
+  ]
+}

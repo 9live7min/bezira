@@ -1,0 +1,28 @@
+{
+  "name": "@vector/geometry",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@vector/core-doc": "workspace:*",
+    "bezier-js": "^6.1.4",
+    "pathkit-wasm": "^1.0.0",
+    "rbush": "^4.0.1",
+    "svg-pathdata": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/rbush": "^4.0.0"
+  }
+}

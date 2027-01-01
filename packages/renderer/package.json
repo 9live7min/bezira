@@ -1,0 +1,30 @@
+{
+  "name": "@vector/renderer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./headless": {
+      "types": "./dist/headless.d.ts",
+      "default": "./dist/headless.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "@vector/core-doc": "workspace:*",
+    "@vector/effects": "workspace:*",
+    "@vector/geometry": "workspace:*",
+    "@vector/typography": "workspace:*",
+    "sharp": "^0.35.6"
+  }
+}

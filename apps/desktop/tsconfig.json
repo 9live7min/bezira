@@ -1,0 +1,21 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "src",
+    "baseUrl": ".",
+    "paths": {
+      "@vector/typography": ["../../packages/typography/dist/index.d.ts"]
+    }
+  },
+  "include": ["src"],
+  "references": [
+    { "path": "../../packages/core-doc" },
+    { "path": "../../packages/typography" },
+    { "path": "../../packages/storage" },
+    { "path": "../../packages/io" },
+    { "path": "../../packages/mcp-server" },
+    { "path": "../../packages/mcp-client" },
+    { "path": "../../packages/plugin-sdk" }
+  ]
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>SVG Batch Bridge</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 12px; background: #14171f; color: #e2e8f0; }
+      textarea, button { width: 100%; box-sizing: border-box; padding: 6px 8px; border-radius: 4px; border: 1px solid #334155; background: #1e293b; color: #f8fafc; font-family: monospace; font-size: 11px; }
+      button { margin-top: 10px; font-family: system-ui, sans-serif; background: #2563eb; border-color: #2563eb; cursor: pointer; font-weight: 600; font-size: 13px; }
+      pre { margin-top: 10px; padding: 8px; background: #0f172a; border-radius: 4px; font-size: 11px; max-height: 150px; overflow: auto; }
+    </style>
+  </head>
+  <body>
+    <textarea id="pathInput" rows="3">M 0 20 L 40 0 L 80 20 L 40 40 Z</textarea>
+    <button id="importBtn">Import SVG Path Snippet</button>
+    <button id="exportBtn">Prepare &amp; Export SVG</button>
+    <pre id="output"></pre>
+    <script>
+      document.getElementById('importBtn').addEventListener('click', function () {
+        var d = document.getElementById('pathInput').value.trim();
+        if (window.vectorUi && d) {
+          window.vectorUi.postMessage('import-snippets', {
+            snippets: [{ name: 'Custom Path', d: d, fill: '#38BDF8' }]
+          });
+        }
+      });
+      document.getElementById('exportBtn').addEventListener('click', function () {
+        if (window.vectorUi) {
+          window.vectorUi.postMessage('prepare-export', {});
+        }
+      });
+      if (window.vectorUi) {
+        window.vectorUi.onMessage(function (msg) {
+          if (msg.type === 'svg-exported') {
+            document.getElementById('output').textContent = msg.payload.exportResult.content;
+          } else if (msg.type === 'snippets-imported') {
+            document.getElementById('output').textContent =
+              'Imported ' + msg.payload.importedCount + ' path(s) into ' + msg.payload.frameId;
+          }
+        });
+      }
+    </script>
+  </body>
+</html>

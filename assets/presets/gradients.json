@@ -1,0 +1,125 @@
+{
+  "version": "1.0.0",
+  "gradients": [
+    {
+      "id": "linear-vapor-sunset",
+      "name": "Vaporwave Sunset",
+      "nameZh": "合成波落日线性渐变",
+      "paint": {
+        "type": "GRADIENT_LINEAR",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "handlePositions": [{ "x": 0.5, "y": 0 }, { "x": 0.5, "y": 1 }, { "x": 1, "y": 0.5 }],
+        "stops": [
+          { "position": 0, "color": { "r": 0.99, "g": 0.84, "b": 0.24, "a": 1 } },
+          { "position": 0.5, "color": { "r": 0.99, "g": 0.34, "b": 0.35, "a": 1 } },
+          { "position": 1, "color": { "r": 0.65, "g": 0.16, "b": 0.72, "a": 1 } }
+        ]
+      }
+    },
+    {
+      "id": "linear-swiss-cobalt",
+      "name": "Cobalt Deep Slate",
+      "nameZh": "深海钴蓝线性渐变",
+      "paint": {
+        "type": "GRADIENT_LINEAR",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "handlePositions": [{ "x": 0, "y": 0 }, { "x": 1, "y": 1 }, { "x": 1, "y": 0 }],
+        "stops": [
+          { "position": 0, "color": { "r": 0.1, "g": 0.3, "b": 0.84, "a": 1 } },
+          { "position": 1, "color": { "r": 0.05, "g": 0.11, "b": 0.26, "a": 1 } }
+        ]
+      }
+    },
+    {
+      "id": "radial-acid-aura",
+      "name": "Acid Aura Glow",
+      "nameZh": "酸性荧光径向光晕",
+      "paint": {
+        "type": "GRADIENT_RADIAL",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "handlePositions": [{ "x": 0.5, "y": 0.5 }, { "x": 0.98, "y": 0.5 }, { "x": 0.5, "y": 0.98 }],
+        "stops": [
+          { "position": 0, "color": { "r": 0.73, "g": 0.99, "b": 0.17, "a": 1 } },
+          { "position": 0.55, "color": { "r": 0.13, "g": 0.91, "b": 0.96, "a": 0.85 } },
+          { "position": 1, "color": { "r": 0.04, "g": 0.04, "b": 0.07, "a": 0 } }
+        ]
+      }
+    },
+    {
+      "id": "angular-chromatic-disc",
+      "name": "Chromatic Conic Disc",
+      "nameZh": "光谱锥形角度渐变",
+      "paint": {
+        "type": "GRADIENT_ANGULAR",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "handlePositions": [{ "x": 0.5, "y": 0.5 }, { "x": 1, "y": 0.5 }, { "x": 0.5, "y": 1 }],
+        "stops": [
+          { "position": 0, "color": { "r": 0.95, "g": 0.2, "b": 0.76, "a": 1 } },
+          { "position": 0.33, "color": { "r": 0.13, "g": 0.91, "b": 0.96, "a": 1 } },
+          { "position": 0.66, "color": { "r": 0.73, "g": 0.99, "b": 0.17, "a": 1 } },
+          { "position": 1, "color": { "r": 0.95, "g": 0.2, "b": 0.76, "a": 1 } }
+        ]
+      }
+    },
+    {
+      "id": "diamond-prism-flare",
+      "name": "Diamond Prism Flare",
+      "nameZh": "棱镜菱形渐变",
+      "paint": {
+        "type": "GRADIENT_DIAMOND",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "handlePositions": [{ "x": 0.5, "y": 0.5 }, { "x": 0.95, "y": 0.5 }, { "x": 0.5, "y": 0.95 }],
+        "stops": [
+          { "position": 0, "color": { "r": 1, "g": 0.98, "b": 0.92, "a": 1 } },
+          { "position": 0.45, "color": { "r": 0.3, "g": 0.46, "b": 0.97, "a": 0.9 } },
+          { "position": 1, "color": { "r": 0.08, "g": 0.07, "b": 0.18, "a": 1 } }
+        ]
+      }
+    },
+    {
+      "id": "freeform-acid-mesh",
+      "name": "Acid Iridescent Mesh",
+      "nameZh": "酸性虹彩自由网格",
+      "paint": {
+        "type": "GRADIENT_FREEFORM",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "mode": "MESH",
+        "points": [
+          { "id": "p1", "x": 0.15, "y": 0.18, "color": { "r": 0.73, "g": 0.99, "b": 0.17, "a": 1 }, "radius": 0.75, "strength": 1.2 },
+          { "id": "p2", "x": 0.85, "y": 0.22, "color": { "r": 0.13, "g": 0.91, "b": 0.96, "a": 1 }, "radius": 0.75, "strength": 1.1 },
+          { "id": "p3", "x": 0.25, "y": 0.82, "color": { "r": 0.48, "g": 0.2, "b": 0.96, "a": 1 }, "radius": 0.8, "strength": 1.1 },
+          { "id": "p4", "x": 0.82, "y": 0.78, "color": { "r": 0.95, "g": 0.2, "b": 0.76, "a": 1 }, "radius": 0.75, "strength": 1.2 }
+        ]
+      }
+    },
+    {
+      "id": "freeform-aurora-silk",
+      "name": "Aurora Silk Freeform",
+      "nameZh": "极光丝绸自由渐变",
+      "paint": {
+        "type": "GRADIENT_FREEFORM",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "mode": "FREEFORM",
+        "points": [
+          { "id": "a1", "x": 0.2, "y": 0.3, "color": { "r": 0.08, "g": 0.72, "b": 0.56, "a": 1 }, "radius": 0.7, "strength": 1.0 },
+          { "id": "a2", "x": 0.7, "y": 0.25, "color": { "r": 0.22, "g": 0.48, "b": 0.96, "a": 1 }, "radius": 0.75, "strength": 1.1 },
+          { "id": "a3", "x": 0.5, "y": 0.8, "color": { "r": 0.06, "g": 0.08, "b": 0.16, "a": 1 }, "radius": 0.85, "strength": 1.2 }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "@vector/io",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./node": {
+      "types": "./dist/node-export.d.ts",
+      "default": "./dist/node-export.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@vector/core-doc": "workspace:*",
+    "@vector/effects": "workspace:*",
+    "@vector/geometry": "workspace:*",
+    "@vector/node-graph": "workspace:*",
+    "@vector/procedural": "workspace:*",
+    "@vector/renderer": "workspace:*",
+    "@vector/typography": "workspace:*",
+    "fast-xml-parser": "^5.12.2",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
+    "svg-parser": "^2.1.0",
+    "svg-pathdata": "^9.0.0",
+    "svgo": "^4.1.0"
+  }
+}

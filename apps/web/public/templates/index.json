@@ -1,0 +1,678 @@
+{
+  "version": "1.0.0",
+  "count": 24,
+  "templates": [
+    {
+      "id": "01-swiss-grid",
+      "file": "01-swiss-grid.gfxproj",
+      "titleEn": "Swiss International Grid Poster",
+      "titleZh": "瑞士国际网格海报",
+      "category": "Poster & Print",
+      "description": "Asymmetric Swiss modular grid poster with Auto Layout blocks, 6-column LayoutGrid, and bold grotesque typography.",
+      "descriptionZh": "非对称瑞士国际主义模块化网格海报，结合 Auto Layout 模块、6 列 LayoutGrid 与高对比粗黑无衬线字体排版。",
+      "features": [
+        "Auto Layout",
+        "LayoutGrid",
+        "Modular Typography"
+      ],
+      "thumbnail": "thumbs/01-swiss-grid.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 26,
+      "dimensions": {
+        "width": 800,
+        "height": 1131,
+        "units": "px"
+      },
+      "featuresZh": [
+        "自动布局",
+        "6列布局网格",
+        "模块化排版"
+      ]
+    },
+    {
+      "id": "02-red-geometric",
+      "file": "02-red-geometric.gfxproj",
+      "titleEn": "Red Geometric Composition",
+      "titleZh": "红色几何构成",
+      "category": "Poster & Print",
+      "description": "Bold vermilion, crimson, and obsidian modernist geometric poster built with Boolean Subtract/Intersect paths, rotated beams, arcs, and Swiss typography.",
+      "descriptionZh": "朱红、深绯与曜石黑强对比现代主义几何构成海报，融合布尔差集/交集路径、斜交结构梁、扇形弧与瑞士网格字体。",
+      "features": [
+        "Boolean Operations",
+        "Constructivist Geometry",
+        "Swiss Red/Black Palette"
+      ],
+      "thumbnail": "thumbs/02-red-geometric.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 23,
+      "dimensions": {
+        "width": 800,
+        "height": 1060,
+        "units": "px"
+      },
+      "featuresZh": [
+        "布尔运算",
+        "构成主义几何",
+        "瑞士红黑配色"
+      ]
+    },
+    {
+      "id": "03-jp-gradient-poster",
+      "file": "03-jp-gradient-poster.gfxproj",
+      "titleEn": "Contemporary Japanese Gradient Poster",
+      "titleZh": "当代日系渐变海报",
+      "category": "Poster & Print",
+      "description": "Soft iridescent atmospheric freeform mesh gradients and translucent light spheres paired with a crisp Japanese/Latin minimal editorial grid.",
+      "descriptionZh": "柔和虹彩多点网格渐变与通透光晕球体，搭配当代东京展陈风格的日英极简网格编排与 Auto Layout 信息栏。",
+      "features": [
+        "GRADIENT_FREEFORM Mesh",
+        "Procedural: freeformBlob",
+        "Japanese Minimal Editorial Grid"
+      ],
+      "thumbnail": "thumbs/03-jp-gradient-poster.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 26,
+      "dimensions": {
+        "width": 840,
+        "height": 1188,
+        "units": "px"
+      },
+      "featuresZh": [
+        "自由网格渐变",
+        "流体光晕生成",
+        "日系极简网格"
+      ]
+    },
+    {
+      "id": "04-experimental-type",
+      "file": "04-experimental-type.gfxproj",
+      "titleEn": "High-Density Experimental Typography",
+      "titleZh": "高密度实验字体排版",
+      "category": "Typography",
+      "description": "High-density kinetic typographic poster layering all six non-destructive experimental type modes: grid, radialArray, slice, wave, density, and stagger.",
+      "descriptionZh": "高密度实验性动态字体排版海报，同屏编排网格矩阵、双环放射阵列、水平错切、正弦波浪、密度渐变与错位节奏六种非破坏性文字模式。",
+      "features": [
+        "Experimental Type: radialArray/wave/grid",
+        "Experimental Type: density/slice/stagger",
+        "High-Density Kinetic Layout"
+      ],
+      "thumbnail": "thumbs/04-experimental-type.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 15,
+      "dimensions": {
+        "width": 900,
+        "height": 1140,
+        "units": "px"
+      },
+      "featuresZh": [
+        "放射/波浪/网格字",
+        "密度/错切/错位字",
+        "高密度动态排版"
+      ]
+    },
+    {
+      "id": "05-parametric-op-art",
+      "file": "05-parametric-op-art.gfxproj",
+      "titleEn": "Moiré Pattern Art",
+      "titleZh": "莫尔纹艺术",
+      "category": "Procedural & Generative",
+      "description": "Optical Moiré interference study combining angled line gratings, dual-center concentric Moiré rings, dashed optical rings, and 3:4 harmonic Lissajous curves.",
+      "descriptionZh": "高对比度光学莫尔纹干涉艺术海报，叠合斜交光栅、双心干涉环、渐进虚线同心环与 3:4 利萨如谐波曲线。",
+      "features": [
+        "Procedural: moire (rings & lines)",
+        "Procedural: concentricRings",
+        "Procedural: lissajous"
+      ],
+      "thumbnail": "thumbs/05-parametric-op-art.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 11,
+      "dimensions": {
+        "width": 900,
+        "height": 1040,
+        "units": "px"
+      },
+      "featuresZh": [
+        "莫尔纹光栅与环",
+        "同心干涉环",
+        "利萨如谐波曲线"
+      ]
+    },
+    {
+      "id": "06-voronoi-delaunay",
+      "file": "06-voronoi-delaunay.gfxproj",
+      "titleEn": "Voronoi & Delaunay Abstract Composition",
+      "titleZh": "泰森多边形与德劳内晶格构图",
+      "category": "Procedural & Generative",
+      "description": "Combines facetedGradient triangulation, Delaunay wireframe overlay, and Lloyd-relaxed Voronoi cellular shards.",
+      "descriptionZh": "组合低多边形分面渐变、德劳内三角剖分线框与经 Lloyd 松弛优化的泰森多边形晶格细胞构图。",
+      "features": [
+        "Procedural: voronoi",
+        "Procedural: delaunay",
+        "Procedural: facetedGradient"
+      ],
+      "thumbnail": "thumbs/06-voronoi-delaunay.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 8,
+      "dimensions": {
+        "width": 960,
+        "height": 960,
+        "units": "px"
+      },
+      "featuresZh": [
+        "泰森多边形",
+        "德劳内三角网",
+        "分面渐变构图"
+      ]
+    },
+    {
+      "id": "07-flow-field",
+      "file": "07-flow-field.gfxproj",
+      "titleEn": "Blue Flow Field Art",
+      "titleZh": "蓝色流场艺术",
+      "category": "Procedural & Generative",
+      "description": "Deep cobalt, ultramarine, and electric cyan curl-noise flow field with dual attractors, counter-vortex repulsor, and editable cubic Bezier hero streamlines.",
+      "descriptionZh": "深钴蓝、群青与电光青色谱的旋度噪点流场艺术，内置双吸引子、排斥涡旋力场与可直接编辑的三次贝塞尔主干流线。",
+      "features": [
+        "Procedural: flowField (Curl Noise)",
+        "Cobalt-Cyan Spectrum",
+        "Editable Cubic Streamlines"
+      ],
+      "thumbnail": "thumbs/07-flow-field.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 33,
+      "dimensions": {
+        "width": 1000,
+        "height": 1000,
+        "units": "px"
+      },
+      "featuresZh": [
+        "旋度噪点流场",
+        "钴蓝青色谱",
+        "可编辑三次流线"
+      ]
+    },
+    {
+      "id": "08-risograph-print",
+      "file": "08-risograph-print.gfxproj",
+      "titleEn": "Screenprint / Risograph Poster",
+      "titleZh": "丝网印刷效果海报",
+      "category": "Poster & Print",
+      "description": "Screenprint and Risograph duotone poster combining halftone, screenprint, and overprint PrintTextureLayers with MULTIPLY soy-ink vector passes and registration marks.",
+      "descriptionZh": "丝网印刷与孔版 Risograph 套印海报，结合半色调网屏、丝网质感与套印偏移纹理层，叠加 MULTIPLY 正片叠底专色矢量与套准十字线。",
+      "features": [
+        "PrintTextures: screenprint/halftone/overprint",
+        "MULTIPLY Ink Passes",
+        "Registration Marks"
+      ],
+      "thumbnail": "thumbs/08-risograph-print.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 23,
+      "dimensions": {
+        "width": 800,
+        "height": 1120,
+        "units": "px"
+      },
+      "featuresZh": [
+        "丝网/半色调/套印",
+        "正片叠底专色",
+        "套准十字标记"
+      ]
+    },
+    {
+      "id": "09-mad-gfx-experimental",
+      "file": "09-mad-gfx-experimental.gfxproj",
+      "titleEn": "MAD GFX Experimental Visual",
+      "titleZh": "MAD GFX 实验视觉",
+      "category": "Experimental",
+      "description": "Kinetic futuristic MAD GFX poster combining a 4-point GRADIENT_FREEFORM mesh, fluidDomain ribbons, chromaticJitter flares, superellipse geometry, glitch-sliced type, and halftone/dither textures.",
+      "descriptionZh": "高能量未来主义 MAD GFX 实验视觉海报，融合四点自由网格渐变、域扭曲流体、色散光斑、超椭圆星芒、错切实验字体与半色调/抖动扫描带。",
+      "features": [
+        "GRADIENT_FREEFORM Mesh",
+        "Procedural: fluidDomain/superellipse/chromaticJitter",
+        "Experimental Type: slice + PrintTexture"
+      ],
+      "thumbnail": "thumbs/09-mad-gfx-experimental.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 18,
+      "dimensions": {
+        "width": 900,
+        "height": 1120,
+        "units": "px"
+      },
+      "featuresZh": [
+        "自由网格渐变",
+        "流体/超椭圆/色散",
+        "错切字与印刷纹理"
+      ]
+    },
+    {
+      "id": "10-jp-editorial-vertical",
+      "file": "10-jp-editorial-vertical.gfxproj",
+      "titleEn": "Japanese Vertical Typography Poster",
+      "titleZh": "日文竖排海报",
+      "category": "Typography",
+      "description": "Wabi-sabi Japanese vertical typography poster featuring VERTICAL_RL writing mode, kinsoku punctuation rules, paper-textured pigment field, and vermilion hanko seal.",
+      "descriptionZh": "侘寂美学日式竖排海报，完整启用 VERTICAL_RL 竖排排版与避头尾标点禁则，融合纸张纹理矿物色块、靛青满月与朱红落款印章。",
+      "features": [
+        "VERTICAL_RL Writing Mode",
+        "Kinsoku Punctuation",
+        "Wabi-Sabi Composition"
+      ],
+      "thumbnail": "thumbs/10-jp-editorial-vertical.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 14,
+      "dimensions": {
+        "width": 840,
+        "height": 1188,
+        "units": "px"
+      },
+      "featuresZh": [
+        "竖排排版模式",
+        "标点避头尾禁则",
+        "侘寂构图与印章"
+      ]
+    },
+    {
+      "id": "11-cjk-bilingual-brand",
+      "file": "11-cjk-bilingual-brand.gfxproj",
+      "titleEn": "Contemporary Brand Identity",
+      "titleZh": "当代品牌视觉识别",
+      "category": "Brand & Identity",
+      "description": "Contemporary CJK + Latin brand identity system featuring a Boolean emblem, bound color DesignVariables with two theme modes, and Auto Layout specification cards.",
+      "descriptionZh": "当代中英双语品牌视觉识别手册，包含布尔异或矢量徽标、双主题模式色彩变量（墨色朱红/青花瓷蓝）与 Auto Layout 规范卡片。",
+      "features": [
+        "CJK + Latin Mixing",
+        "Design Variables & Modes",
+        "Boolean Emblem"
+      ],
+      "thumbnail": "thumbs/11-cjk-bilingual-brand.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 21,
+      "dimensions": {
+        "width": 1200,
+        "height": 840,
+        "units": "px"
+      },
+      "featuresZh": [
+        "中英混排体系",
+        "设计变量与多主题",
+        "布尔矢量徽标"
+      ]
+    },
+    {
+      "id": "12-saas-ui-system",
+      "file": "12-saas-ui-system.gfxproj",
+      "titleEn": "Desktop Application UI",
+      "titleZh": "桌面应用界面",
+      "category": "UI & Design Systems",
+      "description": "1440×900 responsive desktop SaaS application UI built with nested Auto Layout, Constraints, KPI Card Components/Instances, and Light/Dark variable modes.",
+      "descriptionZh": "1440×900 响应式桌面端 SaaS 应用界面系统，采用嵌套 Auto Layout、约束系统、KPI 指标卡组件实例覆盖与明暗主题变量。",
+      "features": [
+        "Nested Auto Layout",
+        "Components & Instances",
+        "Light/Dark Variables"
+      ],
+      "thumbnail": "thumbs/12-saas-ui-system.png",
+      "artboardCount": 1,
+      "pageCount": 2,
+      "nodeCount": 58,
+      "dimensions": {
+        "width": 1440,
+        "height": 900,
+        "units": "px"
+      },
+      "featuresZh": [
+        "嵌套自动布局",
+        "组件与实例系统",
+        "明暗主题变量"
+      ]
+    },
+    {
+      "id": "13-mobile-variants",
+      "file": "13-mobile-variants.gfxproj",
+      "titleEn": "Mobile UI Component Library",
+      "titleZh": "移动端 UI 组件库",
+      "category": "UI & Design Systems",
+      "description": "Dual-artboard mobile UI component library featuring a multi-axis Button COMPONENT_SET, Feature Card component, semantic tokens, and live INSTANCE overrides on iPhone 15 Pro.",
+      "descriptionZh": "双画板移动端 UI 组件库与变体系统，内置多轴 Button 组件集、特性卡片主组件、语义令牌与 iPhone 15 Pro 实时实例覆盖预览。",
+      "features": [
+        "COMPONENT_SET Variants",
+        "INSTANCE Overrides",
+        "iPhone 15 Pro Preview"
+      ],
+      "thumbnail": "thumbs/13-mobile-variants.png",
+      "artboardCount": 2,
+      "pageCount": 1,
+      "nodeCount": 45,
+      "dimensions": {
+        "width": 680,
+        "height": 920,
+        "units": "px"
+      },
+      "featuresZh": [
+        "多轴组件变体集",
+        "实时实例属性覆盖",
+        "移动端画板预览"
+      ]
+    },
+    {
+      "id": "14-album-cover",
+      "file": "14-album-cover.gfxproj",
+      "titleEn": "Album Cover (3000×3000)",
+      "titleZh": "专辑封面 (3000×3000)",
+      "category": "Music & Print",
+      "description": "3000×3000 high-resolution square vinyl and streaming album cover driven by a live Radial Kinetic Ring NODE_GRAPH centerpiece.",
+      "descriptionZh": "3000×3000 黑胶与流媒体正方专辑封面，核心视觉由可调参 Radial Kinetic Ring 节点图实时生成，搭配黑胶唱片盘面排版。",
+      "features": [
+        "3000×3000 Artboard",
+        "NODE_GRAPH: Radial Kinetic Ring",
+        "Vinyl Sleeve Typography"
+      ],
+      "thumbnail": "thumbs/14-album-cover.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 10,
+      "dimensions": {
+        "width": 3000,
+        "height": 3000,
+        "units": "px"
+      },
+      "featuresZh": [
+        "3000×3000 画板",
+        "径向动态环节点图",
+        "黑胶封套排版"
+      ]
+    },
+    {
+      "id": "15-gradient-fold-pleat",
+      "file": "15-gradient-fold-pleat.gfxproj",
+      "titleEn": "Gradient Folded Pleat Art",
+      "titleZh": "渐变折页艺术",
+      "category": "Procedural & Generative",
+      "description": "Sculptural pleated paper and origami gradient artwork combining accordionFold and continuousFold procedural generators with directional light/shadow gradient facets.",
+      "descriptionZh": "雕塑感渐变折页艺术，结合手风琴百褶与连续折纸带程序生成器，叠加明暗受光面渐变折痕，呈现细腻立体光影层次。",
+      "features": [
+        "Procedural: accordionFold",
+        "Procedural: continuousFold",
+        "Layered Gradient Pleat Shading"
+      ],
+      "thumbnail": "thumbs/15-gradient-fold-pleat.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 30,
+      "dimensions": {
+        "width": 900,
+        "height": 1120,
+        "units": "px"
+      },
+      "featuresZh": [
+        "手风琴折页生成",
+        "连续折纸带生成",
+        "立体光影渐变折面"
+      ]
+    },
+    {
+      "id": "16-contour-infographic",
+      "file": "16-contour-infographic.gfxproj",
+      "titleEn": "Data-Driven Infographic & Contour Map",
+      "titleZh": "等高线地形与数据信息图",
+      "category": "Infographic & Data",
+      "description": "Topographic contourLines procedural map paired with structured Auto Layout elevation legend cards and area-share bars.",
+      "descriptionZh": "基于 Marching Squares 算法的等高线地形图，搭配 Auto Layout 海拔分布数据卡片与占比进度条信息图表。",
+      "features": [
+        "Procedural: contourLines",
+        "Auto Layout Legend Cards",
+        "Infographic Bars"
+      ],
+      "thumbnail": "thumbs/16-contour-infographic.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 25,
+      "dimensions": {
+        "width": 1200,
+        "height": 900,
+        "units": "px"
+      },
+      "featuresZh": [
+        "等高线地形生成",
+        "自动布局图例卡",
+        "数据占比信息条"
+      ]
+    },
+    {
+      "id": "17-copperplate-etching",
+      "file": "17-copperplate-etching.gfxproj",
+      "titleEn": "Copperplate Etching Composition",
+      "titleZh": "铜版蚀刻风格构成",
+      "category": "Poster & Print",
+      "description": "Classical-contemporary copperplate intaglio composition combining etching, lineHatch, and paper PrintTextureLayers with editable vector cross-hatching paths and engraved astrolabe geometry.",
+      "descriptionZh": "古典与当代交融的铜版蚀刻风格构成，在棉浆米白纸基上结合 etching 交叉排线、lineHatch 方向调子、矢量刻刀排线与星盘几何排版。",
+      "features": [
+        "PrintTextures: etching/lineHatch/paper",
+        "Vector Cross-Hatching Paths",
+        "Archival Intaglio Typography"
+      ],
+      "thumbnail": "thumbs/17-copperplate-etching.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 15,
+      "dimensions": {
+        "width": 840,
+        "height": 1140,
+        "units": "px"
+      },
+      "featuresZh": [
+        "蚀刻/排线/纸纹层",
+        "可编辑交叉排线",
+        "档案级版画排版"
+      ]
+    },
+    {
+      "id": "18-packaging-print",
+      "file": "18-packaging-print.gfxproj",
+      "titleEn": "Packaging Die-Line with Bleed & Crop Marks",
+      "titleZh": "带出血与裁切线的包装刀版图",
+      "category": "Poster & Print",
+      "description": "Print-ready packaging carton die-line in mm units with CMYK soft-proof metadata, 3mm bleed box, corner crop marks, and cut/fold vector paths.",
+      "descriptionZh": "印刷级毫米单位包装刀版图，内置 CMYK 软打样元数据、3mm 出血框、四角裁切线以及可编辑刀模裁切/折痕虚线路径。",
+      "features": [
+        "MM Print Units",
+        "Bleed & Crop Marks",
+        "Dashed Cut/Fold Vector Paths"
+      ],
+      "thumbnail": "thumbs/18-packaging-print.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 18,
+      "dimensions": {
+        "width": 1100,
+        "height": 860,
+        "units": "mm"
+      },
+      "featuresZh": [
+        "毫米印刷单位",
+        "出血框与裁切标记",
+        "虚线刀模折痕路径"
+      ]
+    },
+    {
+      "id": "19-editorial-zine",
+      "file": "19-editorial-zine.gfxproj",
+      "titleEn": "Magazine Spread (Multi-Page)",
+      "titleZh": "杂志跨页",
+      "category": "Editorial & Print",
+      "description": "Two-page editorial magazine project featuring a 1680×1188 facing-page spread (12-column grid, paper-textured plate, pull quote, 2-column copy) plus a phyllotaxis cover page.",
+      "descriptionZh": "双页杂志跨页排版项目：首页为 1680×1188 对开跨页（12 列版心网格、中缝装订线、纸纹图版、引文栏与双栏正文），次页为斐波那契叶序刊物封面。",
+      "features": [
+        "Multi-Page (Spread + Cover)",
+        "Facing-Page Editorial Grid",
+        "Pull Quote & Multi-Column Type"
+      ],
+      "thumbnail": "thumbs/19-editorial-zine.png",
+      "artboardCount": 2,
+      "pageCount": 2,
+      "nodeCount": 23,
+      "dimensions": {
+        "width": 1680,
+        "height": 1188,
+        "units": "px"
+      },
+      "featuresZh": [
+        "双页（跨页+封面）",
+        "12列对开版心网",
+        "引文栏与双栏正文"
+      ]
+    },
+    {
+      "id": "20-modernist-book-cover",
+      "file": "20-modernist-book-cover.gfxproj",
+      "titleEn": "Modernist Book Cover",
+      "titleZh": "现代主义书籍封面",
+      "category": "Editorial & Print",
+      "description": "Refined 600×900 Swiss International Style book jacket featuring a spine hinge crease, 4-column cover grid, Boolean geometric relief plate, and Georgia serif + grotesque hierarchy.",
+      "descriptionZh": "600×900 瑞士国际主义风格现代主义书籍封面，包含书脊压痕光影、4 列封面版心网格、布尔几何浮雕图版与衬线/无衬线典雅层级。",
+      "features": [
+        "600×900 Book Jacket Grid",
+        "Spine Crease & Geometric Relief",
+        "Serif + Grotesque Hierarchy"
+      ],
+      "thumbnail": "thumbs/20-modernist-book-cover.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 24,
+      "dimensions": {
+        "width": 600,
+        "height": 900,
+        "units": "px"
+      },
+      "featuresZh": [
+        "600×900 书封网格",
+        "书脊压痕与浮雕",
+        "衬线/无衬线层级"
+      ]
+    },
+    {
+      "id": "21-abstract-gradient-ribbons",
+      "file": "21-abstract-gradient-ribbons.gfxproj",
+      "titleEn": "Abstract Gradient Ribbons",
+      "titleZh": "抽象渐变色带",
+      "category": "Procedural & Generative",
+      "description": "Layered translucent gradient ribbon composition built with ribbonBand, pathAlongGradient, and fluidDomain procedural generators plus luminous cubic Bezier crest filaments.",
+      "descriptionZh": "抽象渐变色带视觉艺术，融合渐变丝带（ribbonBand）、沿路径渐变（pathAlongGradient）与域扭曲流体光晕，叠加可编辑贝塞尔高光流线。",
+      "features": [
+        "Procedural: ribbonBand",
+        "Procedural: pathAlongGradient",
+        "Procedural: fluidDomain"
+      ],
+      "thumbnail": "thumbs/21-abstract-gradient-ribbons.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 15,
+      "dimensions": {
+        "width": 960,
+        "height": 1160,
+        "units": "px"
+      },
+      "featuresZh": [
+        "渐变丝带生成",
+        "沿路径渐变分布",
+        "域扭曲流体光晕"
+      ]
+    },
+    {
+      "id": "22-parametric-particles",
+      "file": "22-parametric-particles.gfxproj",
+      "titleEn": "Parametric Particle Composition",
+      "titleZh": "参数化粒子构成",
+      "category": "Procedural & Generative",
+      "description": "Parametric particle emitter and trajectory composition combining Curl/Simplex particleSystem trails, dual orbital attractors, and a golden-angle phyllotaxis particle cluster.",
+      "descriptionZh": "参数化粒子发射与轨迹构成艺术，叠加 Curl/Simplex 粒子流线、双轨吸引子力场、黄金角叶序粒子核与轨道参考线。",
+      "features": [
+        "Procedural: particleSystem",
+        "Procedural: phyllotaxis",
+        "Orbital Force Attractors"
+      ],
+      "thumbnail": "thumbs/22-parametric-particles.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 15,
+      "dimensions": {
+        "width": 1000,
+        "height": 1000,
+        "units": "px"
+      },
+      "featuresZh": [
+        "参数化粒子流线",
+        "黄金角叶序簇",
+        "双轨吸引子力场"
+      ]
+    },
+    {
+      "id": "23-monochrome-geometric",
+      "file": "23-monochrome-geometric.gfxproj",
+      "titleEn": "Monochrome Geometric Art",
+      "titleZh": "单色几何艺术",
+      "category": "Procedural & Generative",
+      "description": "Stark high-contrast pure black-and-white geometric composition combining geometricCutout polygons, nested superellipse curves, Voronoi wireframes, and recursive Sierpinski fractals.",
+      "descriptionZh": "极简高反差纯黑白单色几何艺术，组合奇偶规则镂空多边形（geometricCutout）、超椭圆曲线族、泰森晶格线框与谢尔宾斯基递归分形。",
+      "features": [
+        "Procedural: geometricCutout",
+        "Procedural: superellipse & voronoi",
+        "Procedural: recursiveFractal (Monochrome)"
+      ],
+      "thumbnail": "thumbs/23-monochrome-geometric.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 22,
+      "dimensions": {
+        "width": 900,
+        "height": 1100,
+        "units": "px"
+      },
+      "featuresZh": [
+        "几何镂空多边形",
+        "超椭圆与泰森网",
+        "单色递归分形"
+      ]
+    },
+    {
+      "id": "24-complex-node-graph-art",
+      "file": "24-complex-node-graph-art.gfxproj",
+      "titleEn": "Complex Node-Graph Generative Art",
+      "titleZh": "复杂节点生成艺术",
+      "category": "Procedural & Generative",
+      "description": "Flagship multi-stage generative artwork driven by a 26-node, 29-edge VisualNodeGraph combining Seed, exposed parameters, MathOp, Curl Noise2D, FlowStreamlines, BooleanOp, RepeatRadial, Wave Warp, OKLCH ColorRamp, GradientArt, and Lissajous harmonics.",
+      "descriptionZh": "旗舰级 26 节点、29 连线复杂节点图生成艺术，实时串联随机种子、外露滑块参数、数学运算、旋度噪点流场、布尔运算、放射阵列、波浪变形、OKLCH 色彩斜坡与利萨如核心。",
+      "features": [
+        "NODE_GRAPH: 26-Node Multi-Stage DAG",
+        "4 Exposed Live Parameters",
+        "Boolean + Flow + Warp + Lissajous"
+      ],
+      "thumbnail": "thumbs/24-complex-node-graph-art.png",
+      "artboardCount": 1,
+      "pageCount": 1,
+      "nodeCount": 17,
+      "dimensions": {
+        "width": 1000,
+        "height": 1160,
+        "units": "px"
+      },
+      "featuresZh": [
+        "26节点复杂有向图",
+        "4组外露实时参数",
+        "布尔+流场+波浪变形"
+      ]
+    }
+  ]
+}

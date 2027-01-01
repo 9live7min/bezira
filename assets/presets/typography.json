@@ -1,0 +1,98 @@
+{
+  "version": "1.0.0",
+  "textStyles": [
+    {
+      "id": "swiss-display",
+      "name": "Swiss Display Bold",
+      "nameZh": "瑞士海报主标题",
+      "writingMode": "HORIZONTAL_TB",
+      "run": {
+        "fontFamily": "Arial",
+        "fontWeight": 700,
+        "fontStyle": "normal",
+        "fontSize": 72,
+        "lineHeight": { "unit": "PERCENT", "value": 96 },
+        "letterSpacing": { "unit": "PERCENT", "value": -3 }
+      }
+    },
+    {
+      "id": "brutalist-oversized",
+      "name": "Brutalist Giant Headline",
+      "nameZh": "粗野主义超大标题",
+      "writingMode": "HORIZONTAL_TB",
+      "run": {
+        "fontFamily": "Arial",
+        "fontWeight": 900,
+        "fontStyle": "normal",
+        "fontSize": 108,
+        "lineHeight": { "unit": "PERCENT", "value": 88 },
+        "letterSpacing": { "unit": "PERCENT", "value": -5 }
+      }
+    },
+    {
+      "id": "jp-vertical-editorial",
+      "name": "Japanese Vertical Editorial (縦書き)",
+      "nameZh": "日式竖排刊物正文",
+      "writingMode": "VERTICAL_RL",
+      "run": {
+        "fontFamily": "Microsoft YaHei",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 28,
+        "lineHeight": { "unit": "PERCENT", "value": 165 },
+        "letterSpacing": { "unit": "PIXELS", "value": 2 }
+      }
+    },
+    {
+      "id": "cjk-bilingual-title",
+      "name": "CJK + Latin Bilingual Title",
+      "nameZh": "中英双语品牌标题",
+      "writingMode": "HORIZONTAL_TB",
+      "run": {
+        "fontFamily": "Microsoft YaHei",
+        "fontWeight": 700,
+        "fontStyle": "normal",
+        "fontSize": 42,
+        "lineHeight": { "unit": "PERCENT", "value": 120 },
+        "letterSpacing": { "unit": "PIXELS", "value": 1 }
+      }
+    },
+    {
+      "id": "ui-kpi-numeric",
+      "name": "UI Tabular KPI Metric",
+      "nameZh": "界面等宽数据指标",
+      "writingMode": "HORIZONTAL_TB",
+      "run": {
+        "fontFamily": "Segoe UI",
+        "fontWeight": 700,
+        "fontStyle": "normal",
+        "fontSize": 32,
+        "lineHeight": { "unit": "PERCENT", "value": 115 },
+        "letterSpacing": { "unit": "PERCENT", "value": -2 },
+        "openTypeFeatures": { "tnum": true, "lnum": true }
+      }
+    },
+    {
+      "id": "technical-mono-callout",
+      "name": "Technical Blueprint Callout",
+      "nameZh": "工程蓝图标注体",
+      "writingMode": "HORIZONTAL_TB",
+      "run": {
+        "fontFamily": "Consolas",
+        "fontWeight": 400,
+        "fontStyle": "normal",
+        "fontSize": 13,
+        "lineHeight": { "unit": "PERCENT", "value": 135 },
+        "letterSpacing": { "unit": "PIXELS", "value": 0.8 }
+      }
+    }
+  ],
+  "experimentalPresets": [
+    { "id": "exp-wave", "name": "Kinetic Sine Wave", "nameZh": "正弦波浪字效", "mode": "wave", "seed": 11, "params": { "amplitude": 28, "wavelength": 240, "phase": 0, "rotateToTangent": true } },
+    { "id": "exp-radial", "name": "Orbital Radial Ring", "nameZh": "环形放射字效", "mode": "radialArray", "seed": 22, "params": { "radius": 180, "rings": 1, "startAngleDeg": -90, "sweepDeg": 360, "alignTangent": true } },
+    { "id": "exp-stagger", "name": "Rhythmic Stagger", "nameZh": "交错节奏字效", "mode": "stagger", "seed": 33, "params": { "offsetX": 18, "offsetY": 16, "pattern": "alternate" } },
+    { "id": "exp-tracking", "name": "Tracking Expansion", "nameZh": "字距渐变字效", "mode": "trackingGradient", "seed": 44, "params": { "startTracking": -4, "endTracking": 26, "easing": "easeOut" } },
+    { "id": "exp-size", "name": "Perspective Size Ramp", "nameZh": "字号渐进放大", "mode": "sizeGradient", "seed": 55, "params": { "startScale": 0.6, "endScale": 1.8, "baselineAlign": "BASELINE" } },
+    { "id": "exp-jitter", "name": "Zine Ransom Jitter", "nameZh": "拼贴随机抖动", "mode": "randomJitter", "seed": 66, "params": { "jitterX": 6, "jitterY": 10, "jitterAngleDeg": 14, "jitterScale": 0.18 } }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "version": "1.0.0",
+  "colorSpace": "OKLCH",
+  "palettes": [
+    {
+      "id": "swiss-international",
+      "name": "Swiss International",
+      "nameZh": "瑞士国际网格",
+      "category": "Editorial",
+      "swatches": [
+        { "name": "Paper Off-White", "oklch": { "l": 0.968, "c": 0.008, "h": 85 }, "rgba": { "r": 0.957, "g": 0.949, "b": 0.933, "a": 1 }, "hex": "#f4f2ee" },
+        { "name": "Signal Vermilion", "oklch": { "l": 0.612, "c": 0.232, "h": 27 }, "rgba": { "r": 0.898, "g": 0.204, "b": 0.141, "a": 1 }, "hex": "#e53424" },
+        { "name": "Jet Ink", "oklch": { "l": 0.175, "c": 0.008, "h": 260 }, "rgba": { "r": 0.067, "g": 0.071, "b": 0.082, "a": 1 }, "hex": "#111215" },
+        { "name": "Slate Rule", "oklch": { "l": 0.565, "c": 0.014, "h": 255 }, "rgba": { "r": 0.443, "g": 0.459, "b": 0.486, "a": 1 }, "hex": "#71757c" },
+        { "name": "Cobalt Accent", "oklch": { "l": 0.488, "c": 0.198, "h": 262 }, "rgba": { "r": 0.098, "g": 0.302, "b": 0.835, "a": 1 }, "hex": "#194dd5" }
+      ]
+    },
+    {
+      "id": "bauhaus-construct",
+      "name": "Bauhaus Primary",
+      "nameZh": "包豪斯三原色",
+      "category": "Geometric",
+      "swatches": [
+        { "name": "Warm Cream", "oklch": { "l": 0.952, "c": 0.018, "h": 88 }, "rgba": { "r": 0.945, "g": 0.922, "b": 0.871, "a": 1 }, "hex": "#f1ebde" },
+        { "name": "Bauhaus Red", "oklch": { "l": 0.562, "c": 0.215, "h": 25 }, "rgba": { "r": 0.824, "g": 0.176, "b": 0.145, "a": 1 }, "hex": "#d22d25" },
+        { "name": "Bauhaus Yellow", "oklch": { "l": 0.842, "c": 0.172, "h": 89 }, "rgba": { "r": 0.945, "g": 0.761, "b": 0.133, "a": 1 }, "hex": "#f1c222" },
+        { "name": "Bauhaus Blue", "oklch": { "l": 0.445, "c": 0.168, "h": 258 }, "rgba": { "r": 0.094, "g": 0.275, "b": 0.678, "a": 1 }, "hex": "#1846ad" },
+        { "name": "Charcoal Black", "oklch": { "l": 0.205, "c": 0.008, "h": 60 }, "rgba": { "r": 0.098, "g": 0.094, "b": 0.09, "a": 1 }, "hex": "#191817" }
+      ]
+    },
+    {
+      "id": "risograph-duotone",
+      "name": "Risograph Fluorescent",
+      "nameZh": "孔版印刷双色叠印",
+      "category": "Print",
+      "swatches": [
+        { "name": "Newsprint Ivory", "oklch": { "l": 0.955, "c": 0.022, "h": 92 }, "rgba": { "r": 0.949, "g": 0.929, "b": 0.867, "a": 1 }, "hex": "#f2eddd" },
+        { "name": "Fluorescent Pink", "oklch": { "l": 0.668, "c": 0.238, "h": 356 }, "rgba": { "r": 0.988, "g": 0.286, "b": 0.494, "a": 1 }, "hex": "#fc497e" },
+        { "name": "Medium Blue", "oklch": { "l": 0.518, "c": 0.184, "h": 254 }, "rgba": { "r": 0.129, "g": 0.369, "b": 0.847, "a": 1 }, "hex": "#215ed8" },
+        { "name": "Sunflower Soy", "oklch": { "l": 0.868, "c": 0.175, "h": 94 }, "rgba": { "r": 0.976, "g": 0.808, "b": 0.157, "a": 1 }, "hex": "#f9ce28" },
+        { "name": "Deep Violet Ink", "oklch": { "l": 0.295, "c": 0.115, "h": 286 }, "rgba": { "r": 0.18, "g": 0.122, "b": 0.345, "a": 1 }, "hex": "#2e1f58" }
+      ]
+    },
+    {
+      "id": "acid-chromatic",
+      "name": "Acid Iridescent",
+      "nameZh": "酸性迷幻光谱",
+      "category": "Experimental",
+      "swatches": [
+        { "name": "Obsidian Void", "oklch": { "l": 0.145, "c": 0.018, "h": 285 }, "rgba": { "r": 0.043, "g": 0.039, "b": 0.071, "a": 1 }, "hex": "#0b0a12" },
+        { "name": "Acid Lime", "oklch": { "l": 0.895, "c": 0.242, "h": 131 }, "rgba": { "r": 0.725, "g": 0.988, "b": 0.165, "a": 1 }, "hex": "#b9fc2a" },
+        { "name": "Hyper Cyan", "oklch": { "l": 0.835, "c": 0.158, "h": 196 }, "rgba": { "r": 0.125, "g": 0.914, "b": 0.961, "a": 1 }, "hex": "#20e9f5" },
+        { "name": "Plasma Magenta", "oklch": { "l": 0.655, "c": 0.275, "h": 334 }, "rgba": { "r": 0.949, "g": 0.204, "b": 0.761, "a": 1 }, "hex": "#f234c2" },
+        { "name": "Ultraviolet", "oklch": { "l": 0.505, "c": 0.262, "h": 292 }, "rgba": { "r": 0.482, "g": 0.196, "b": 0.957, "a": 1 }, "hex": "#7b32f4" }
+      ]
+    },
+    {
+      "id": "jp-wabi-sabi",
+      "name": "Japanese Wabi-Sabi",
+      "nameZh": "日式和风静谧",
+      "category": "Editorial",
+      "swatches": [
+        { "name": "Washi Kinari", "oklch": { "l": 0.962, "c": 0.012, "h": 85 }, "rgba": { "r": 0.953, "g": 0.941, "b": 0.914, "a": 1 }, "hex": "#f3f0e9" },
+        { "name": "Sumi Ink", "oklch": { "l": 0.222, "c": 0.008, "h": 70 }, "rgba": { "r": 0.114, "g": 0.11, "b": 0.102, "a": 1 }, "hex": "#1d1c1a" },
+        { "name": "Shu Vermilion Seal", "oklch": { "l": 0.558, "c": 0.198, "h": 28 }, "rgba": { "r": 0.808, "g": 0.188, "b": 0.133, "a": 1 }, "hex": "#ce3022" },
+        { "name": "Ai Indigo", "oklch": { "l": 0.345, "c": 0.072, "h": 252 }, "rgba": { "r": 0.145, "g": 0.208, "b": 0.329, "a": 1 }, "hex": "#253554" },
+        { "name": "Matcha Mist", "oklch": { "l": 0.725, "c": 0.045, "h": 122 }, "rgba": { "r": 0.624, "g": 0.678, "b": 0.569, "a": 1 }, "hex": "#9fad91" }
+      ]
+    },
+    {
+      "id": "saas-modern-ui",
+      "name": "SaaS UI Tokens",
+      "nameZh": "现代 SaaS 界面",
+      "category": "UI",
+      "swatches": [
+        { "name": "Surface Light", "oklch": { "l": 0.985, "c": 0.003, "h": 250 }, "rgba": { "r": 0.976, "g": 0.98, "b": 0.988, "a": 1 }, "hex": "#f9fafc" },
+        { "name": "Surface Dark", "oklch": { "l": 0.178, "c": 0.015, "h": 258 }, "rgba": { "r": 0.067, "g": 0.078, "b": 0.106, "a": 1 }, "hex": "#11141b" },
+        { "name": "Electric Indigo", "oklch": { "l": 0.558, "c": 0.228, "h": 268 }, "rgba": { "r": 0.286, "g": 0.349, "b": 0.961, "a": 1 }, "hex": "#4959f5" },
+        { "name": "Emerald Positive", "oklch": { "l": 0.695, "c": 0.168, "h": 158 }, "rgba": { "r": 0.082, "g": 0.718, "b": 0.482, "a": 1 }, "hex": "#15b77b" },
+        { "name": "Amber Warning", "oklch": { "l": 0.785, "c": 0.162, "h": 76 }, "rgba": { "r": 0.961, "g": 0.659, "b": 0.145, "a": 1 }, "hex": "#f5a825" }
+      ]
+    },
+    {
+      "id": "blueprint-cad",
+      "name": "Architectural Blueprint",
+      "nameZh": "建筑工程蓝图",
+      "category": "Technical",
+      "swatches": [
+        { "name": "Prussian Blueprint", "oklch": { "l": 0.265, "c": 0.095, "h": 255 }, "rgba": { "r": 0.055, "g": 0.129, "b": 0.278, "a": 1 }, "hex": "#0e2147" },
+        { "name": "Drafting White", "oklch": { "l": 0.965, "c": 0.008, "h": 230 }, "rgba": { "r": 0.918, "g": 0.949, "b": 0.988, "a": 1 }, "hex": "#eaf2fc" },
+        { "name": "Cyan Grid", "oklch": { "l": 0.745, "c": 0.115, "h": 225 }, "rgba": { "r": 0.341, "g": 0.71, "b": 0.945, "a": 1 }, "hex": "#57b5f1" },
+        { "name": "Callout Amber", "oklch": { "l": 0.815, "c": 0.148, "h": 82 }, "rgba": { "r": 0.98, "g": 0.741, "b": 0.243, "a": 1 }, "hex": "#fabd3e" }
+      ]
+    },
+    {
+      "id": "vaporwave-crt",
+      "name": "Vaporwave CRT Sunset",
+      "nameZh": "复古合成波落日",
+      "category": "Retro",
+      "swatches": [
+        { "name": "Midnight Synth", "oklch": { "l": 0.185, "c": 0.075, "h": 298 }, "rgba": { "r": 0.11, "g": 0.055, "b": 0.2, "a": 1 }, "hex": "#1c0e33" },
+        { "name": "Neon Sunset", "oklch": { "l": 0.695, "c": 0.215, "h": 22 }, "rgba": { "r": 0.988, "g": 0.345, "b": 0.349, "a": 1 }, "hex": "#fc5859" },
+        { "name": "Synth Gold", "oklch": { "l": 0.875, "c": 0.165, "h": 88 }, "rgba": { "r": 0.988, "g": 0.835, "b": 0.239, "a": 1 }, "hex": "#fcd53d" },
+        { "name": "CRT Cyan", "oklch": { "l": 0.845, "c": 0.142, "h": 195 }, "rgba": { "r": 0.208, "g": 0.918, "b": 0.961, "a": 1 }, "hex": "#35eaf5" },
+        { "name": "Hot Orchid", "oklch": { "l": 0.665, "c": 0.258, "h": 335 }, "rgba": { "r": 0.969, "g": 0.243, "b": 0.776, "a": 1 }, "hex": "#f73ec6" }
+      ]
+    }
+  ]
+}

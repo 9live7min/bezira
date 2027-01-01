@@ -1,0 +1,30 @@
+{
+  "name": "@vector/procedural",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@vector/core-doc": "workspace:*",
+    "@vector/effects": "workspace:*",
+    "@vector/geometry": "workspace:*",
+    "d3-delaunay": "^6.0.6",
+    "delaunator": "^5.1.0",
+    "earcut": "^3.3.0",
+    "simplex-noise": "^4.0.3"
+  },
+  "devDependencies": {
+    "@types/d3-delaunay": "^6.0.4"
+  }
+}

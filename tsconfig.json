@@ -1,0 +1,21 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/core-doc" },
+    { "path": "./packages/geometry" },
+    { "path": "./packages/effects" },
+    { "path": "./packages/typography" },
+    { "path": "./packages/layout" },
+    { "path": "./packages/design-system" },
+    { "path": "./packages/procedural" },
+    { "path": "./packages/node-graph" },
+    { "path": "./packages/storage" },
+    { "path": "./packages/renderer" },
+    { "path": "./packages/io" },
+    { "path": "./packages/mcp-server" },
+    { "path": "./packages/mcp-client" },
+    { "path": "./packages/plugin-sdk" },
+    { "path": "./apps/web" },
+    { "path": "./apps/desktop" }
+  ]
+}

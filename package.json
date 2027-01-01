@@ -1,0 +1,24 @@
+{
+  "name": "vector-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -b tsconfig.json",
+    "build": "tsc -b tsconfig.json",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "bench": "tsx benchmarks/run-all.ts",
+    "dev:web": "pnpm --filter @vector/web dev",
+    "dev:desktop": "pnpm --filter @vector/desktop dev",
+    "dist:win": "pnpm --filter @vector/desktop pack:win"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "electron": "^45.8.3",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.18",
+    "typescript": "~5.8.3",
+    "vitest": "^5.1.2"
+  }
+}

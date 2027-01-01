@@ -1,0 +1,22 @@
+packages:
+  - 'packages/*'
+  - 'apps/*'
+  - 'plugins/*'
+
+allowBuilds:
+  electron: true
+  esbuild: true
+  '@napi-rs/canvas': true
+  sharp: true
+  electron-winstaller: false
+
+minimumReleaseAgeExclude:
+  - electron@45.8.3
+  - tsx@4.23.18
+  - lucide-react@1.97.0
+
+onlyBuiltDependencies:
+  - electron
+  - esbuild
+  - '@napi-rs/canvas'
+  - sharp

@@ -1,0 +1,45 @@
+{
+  "version": "1.0.0",
+  "nodeGraphs": [
+    {
+      "id": "radial-kinetic-ring",
+      "name": "Radial Kinetic Ring",
+      "nameZh": "放射动态环",
+      "description": "Kinetic radial ring driven by star primitives, radial repeat, and OKLCH color ramp",
+      "width": 480,
+      "height": 480,
+      "seed": 1337,
+      "exposedParams": { "ringCount": 18, "ringRadius": 150, "petalPoints": 5 }
+    },
+    {
+      "id": "voronoi-mosaic",
+      "name": "Voronoi Mosaic",
+      "nameZh": "泰森多边形马赛克",
+      "description": "Lloyd-relaxed Voronoi cellular mosaic with wave warp and paper print texture",
+      "width": 480,
+      "height": 480,
+      "seed": 2026,
+      "exposedParams": { "sites": 28, "warpIntensity": 0.18 }
+    },
+    {
+      "id": "flow-field-streamlines",
+      "name": "Flow Field Streamlines",
+      "nameZh": "流场流线",
+      "description": "Curl-noise 2D field integrated into smooth cubic Bezier streamlines",
+      "width": 480,
+      "height": 480,
+      "seed": 777,
+      "exposedParams": { "streamCount": 72, "fieldScale": 0.008 }
+    },
+    {
+      "id": "swiss-noise-grid",
+      "name": "Swiss Noise Grid",
+      "nameZh": "瑞士噪点网格",
+      "description": "Swiss modular grid with jittered geometry, signal palette, and halftone texture",
+      "width": 480,
+      "height": 480,
+      "seed": 1968,
+      "exposedParams": { "cols": 6, "rows": 6, "jitter": 8 }
+    }
+  ]
+}

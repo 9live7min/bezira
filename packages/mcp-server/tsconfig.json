@@ -1,0 +1,23 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "src"
+  },
+  "include": ["src"],
+  "references": [
+    { "path": "../core-doc" },
+    { "path": "../geometry" },
+    { "path": "../effects" },
+    { "path": "../typography" },
+    { "path": "../renderer" },
+    { "path": "../storage" },
+    { "path": "../io" },
+    { "path": "../layout" },
+    { "path": "../design-system" },
+    { "path": "../procedural" },
+    { "path": "../node-graph" },
+    { "path": "../mcp-client" },
+    { "path": "../plugin-sdk" }
+  ]
+}

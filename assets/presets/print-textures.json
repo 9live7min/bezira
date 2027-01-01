@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "printTextures": [
+    { "id": "pt-paper", "kind": "paper", "name": "Cold-Press Paper Fiber", "nameZh": "冷压纸张纤维", "visible": true, "scale": 2, "density": 0.55, "intensity": 0.45, "angle": 25, "seed": 101, "inkColors": [{ "r": 0.96, "g": 0.94, "b": 0.89, "a": 1 }], "blendMode": "MULTIPLY" },
+    { "id": "pt-film-grain", "kind": "filmGrain", "name": "35mm Silver Film Grain", "nameZh": "35mm 胶片颗粒", "visible": true, "scale": 1.5, "density": 0.5, "intensity": 0.35, "angle": 0, "seed": 202, "inkColors": [], "blendMode": "OVERLAY" },
+    { "id": "pt-halftone", "kind": "halftone", "name": "45° Halftone Screen", "nameZh": "45° 半色调网屏", "visible": true, "scale": 2, "density": 0.62, "intensity": 0.85, "angle": 45, "seed": 303, "inkColors": [{ "r": 0.08, "g": 0.08, "b": 0.1, "a": 1 }], "blendMode": "MULTIPLY" },
+    { "id": "pt-screenprint", "kind": "screenprint", "name": "Duotone Screenprint", "nameZh": "双色丝网印刷", "visible": true, "scale": 2, "density": 0.55, "intensity": 0.8, "angle": 15, "seed": 404, "inkColors": [{ "r": 0.98, "g": 0.28, "b": 0.49, "a": 1 }, { "r": 0.13, "g": 0.37, "b": 0.85, "a": 1 }], "blendMode": "NORMAL" },
+    { "id": "pt-overprint", "kind": "overprint", "name": "Press Overprint Shift", "nameZh": "套印错位叠色", "visible": true, "scale": 2.5, "density": 0.5, "intensity": 0.75, "angle": 30, "seed": 505, "inkColors": [{ "r": 0.98, "g": 0.28, "b": 0.49, "a": 1 }, { "r": 0.13, "g": 0.37, "b": 0.85, "a": 1 }], "blendMode": "MULTIPLY" },
+    { "id": "pt-color-separation", "kind": "colorSeparation", "name": "CMYK Rosette Separation", "nameZh": "CMYK 分色玫瑰网点", "visible": true, "scale": 2, "density": 0.6, "intensity": 0.85, "angle": 15, "seed": 606, "inkColors": [], "blendMode": "NORMAL" },
+    { "id": "pt-dither", "kind": "dither", "name": "Ordered Bayer Dither", "nameZh": "有序抖动网点", "visible": true, "scale": 1.5, "density": 0.52, "intensity": 0.88, "angle": 0, "seed": 707, "inkColors": [{ "r": 0.11, "g": 0.05, "b": 0.2, "a": 1 }, { "r": 0.21, "g": 0.92, "b": 0.96, "a": 1 }], "blendMode": "NORMAL" },
+    { "id": "pt-pixelate", "kind": "pixelate", "name": "Retro Grid Pixelate", "nameZh": "复古像素化网格", "visible": true, "scale": 2, "density": 0.5, "intensity": 1, "angle": 0, "seed": 808, "inkColors": [], "blendMode": "NORMAL" },
+    { "id": "pt-noise", "kind": "noise", "name": "Seeded Monochrome Noise", "nameZh": "可控单色噪点", "visible": true, "scale": 1, "density": 0.5, "intensity": 0.4, "angle": 0, "seed": 909, "inkColors": [], "blendMode": "OVERLAY" },
+    { "id": "pt-photocopy", "kind": "photocopy", "name": "Zine Photocopy Toner", "nameZh": "复印机碳粉噪点", "visible": true, "scale": 1.5, "density": 0.6, "intensity": 0.85, "angle": 0, "seed": 1010, "inkColors": [{ "r": 0.06, "g": 0.06, "b": 0.07, "a": 1 }], "blendMode": "NORMAL" },
+    { "id": "pt-etching", "kind": "etching", "name": "Copperplate Crosshatch", "nameZh": "铜版蚀刻交叉排线", "visible": true, "scale": 1.5, "density": 0.6, "intensity": 0.85, "angle": 45, "seed": 1111, "inkColors": [{ "r": 0.14, "g": 0.1, "b": 0.08, "a": 1 }], "blendMode": "MULTIPLY" },
+    { "id": "pt-line-hatch", "kind": "lineHatch", "name": "Directional Line Hatch", "nameZh": "方向线条排布", "visible": true, "scale": 1.8, "density": 0.55, "intensity": 0.85, "angle": 35, "seed": 1212, "inkColors": [{ "r": 0.08, "g": 0.09, "b": 0.12, "a": 1 }], "blendMode": "MULTIPLY" },
+    { "id": "pt-dot-density", "kind": "dotDensity", "name": "FM Stipple Dot Density", "nameZh": "随机密度点刻网", "visible": true, "scale": 1.5, "density": 0.6, "intensity": 0.85, "angle": 0, "seed": 1313, "inkColors": [{ "r": 0.08, "g": 0.08, "b": 0.1, "a": 1 }], "blendMode": "MULTIPLY" }
+  ]
+}

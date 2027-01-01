@@ -1,0 +1,19 @@
+{
+  "id": "vector.palette-extractor",
+  "name": "Palette Extractor",
+  "version": "1.0.0",
+  "apiVersion": "1.0",
+  "description": "Analyzes fills and strokes of selected nodes or active page and generates an organized swatch bar with OKLCH labels.",
+  "author": "Vector Studio",
+  "entry": "dist/index.js",
+  "ui": {
+    "entry": "ui/index.html",
+    "title": "Palette Extractor",
+    "width": 340,
+    "height": 360
+  },
+  "permissions": ["doc:read", "doc:write", "ui:panel", "storage:local"],
+  "commands": [
+    { "id": "extract", "title": "Extract Palette Swatches" }
+  ]
+}

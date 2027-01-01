@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Experimental Type Lab</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 12px; background: #14171f; color: #e2e8f0; }
+      label { display: block; margin: 10px 0 4px; font-size: 12px; color: #94a3b8; }
+      select, input, button { width: 100%; box-sizing: border-box; padding: 6px 8px; border-radius: 4px; border: 1px solid #334155; background: #1e293b; color: #f8fafc; }
+      button { margin-top: 14px; background: #2563eb; border-color: #2563eb; cursor: pointer; font-weight: 600; }
+      .status { margin-top: 10px; font-size: 12px; color: #38bdf8; }
+    </style>
+  </head>
+  <body>
+    <label for="mode">Layout Mode</label>
+    <select id="mode">
+      <option value="wave">Wave</option>
+      <option value="radial">Radial</option>
+      <option value="stagger">Stagger</option>
+    </select>
+    <label for="text">Text</label>
+    <input id="text" type="text" value="VECTOR STUDIO" />
+    <label for="fontSize">Font Size</label>
+    <input id="fontSize" type="number" min="10" max="96" value="28" />
+    <button id="run">Generate Type</button>
+    <div id="status" class="status"></div>
+    <script>
+      document.getElementById('run').addEventListener('click', function () {
+        var mode = document.getElementById('mode').value;
+        var text = document.getElementById('text').value;
+        var fontSize = Number(document.getElementById('fontSize').value) || 28;
+        if (window.vectorUi) {
+          window.vectorUi.postMessage('generate', { mode: mode, text: text, fontSize: fontSize });
+        }
+      });
+      if (window.vectorUi) {
+        window.vectorUi.onMessage(function (msg) {
+          if (msg.type === 'generated') {
+            document.getElementById('status').textContent =
+              'Generated ' + msg.payload.glyphNodeCount + ' text nodes (' + msg.payload.mode + ')';
+          }
+        });
+      }
+    </script>
+  </body>
+</html>

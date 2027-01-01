@@ -1,0 +1,21 @@
+{
+  "id": "vector.geometric-composer",
+  "name": "Geometric Composer",
+  "version": "1.0.0",
+  "apiVersion": "1.0",
+  "description": "Generates customizable modular geometric compositions (concentric rings, modular grids, and radial star bursts).",
+  "author": "Vector Studio",
+  "entry": "dist/index.js",
+  "ui": {
+    "entry": "ui/index.html",
+    "title": "Geometric Composer",
+    "width": 320,
+    "height": 380
+  },
+  "permissions": ["doc:read", "doc:write", "ui:panel", "storage:local"],
+  "commands": [
+    { "id": "rings", "title": "Concentric Rings" },
+    { "id": "grid", "title": "Modular Grid" },
+    { "id": "radial-star", "title": "Radial Star" }
+  ]
+}

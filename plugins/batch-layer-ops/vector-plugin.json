@@ -1,0 +1,23 @@
+{
+  "id": "vector.batch-layer-ops",
+  "name": "Batch Layer Ops",
+  "version": "1.0.0",
+  "apiVersion": "1.0",
+  "description": "Batch rename (prefix/suffix/regex), sequential numbering, lock/unlock, opacity, and align operations.",
+  "author": "Vector Studio",
+  "entry": "dist/index.js",
+  "ui": {
+    "entry": "ui/index.html",
+    "title": "Batch Layer Ops",
+    "width": 320,
+    "height": 400
+  },
+  "permissions": ["doc:read", "doc:write", "ui:panel"],
+  "commands": [
+    { "id": "rename", "title": "Batch Rename" },
+    { "id": "number", "title": "Sequential Numbering" },
+    { "id": "lock", "title": "Batch Lock / Unlock" },
+    { "id": "opacity", "title": "Batch Opacity" },
+    { "id": "align", "title": "Batch Align" }
+  ]
+}

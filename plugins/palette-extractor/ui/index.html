@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Palette Extractor</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 12px; background: #14171f; color: #e2e8f0; }
+      label { display: block; margin: 10px 0 4px; font-size: 12px; color: #94a3b8; }
+      input, button { width: 100%; box-sizing: border-box; padding: 6px 8px; border-radius: 4px; border: 1px solid #334155; background: #1e293b; color: #f8fafc; }
+      button { margin-top: 14px; background: #2563eb; border-color: #2563eb; cursor: pointer; font-weight: 600; }
+      ul { margin: 12px 0 0; padding: 0; list-style: none; font-size: 12px; }
+      li { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+      .chip { width: 16px; height: 16px; border-radius: 3px; border: 1px solid #475569; }
+    </style>
+  </head>
+  <body>
+    <label for="maxColors">Max Swatches</label>
+    <input id="maxColors" type="number" min="1" max="24" value="8" />
+    <button id="extract">Extract Palette Bar</button>
+    <ul id="swatches"></ul>
+    <script>
+      document.getElementById('extract').addEventListener('click', function () {
+        var maxColors = Number(document.getElementById('maxColors').value) || 8;
+        if (window.vectorUi) {
+          window.vectorUi.postMessage('extract', { maxColors: maxColors });
+        }
+      });
+      if (window.vectorUi) {
+        window.vectorUi.onMessage(function (msg) {
+          if (msg.type === 'palette-extracted') {
+            var ul = document.getElementById('swatches');
+            ul.innerHTML = '';
+            msg.payload.swatches.forEach(function (s) {
+              var li = document.createElement('li');
+              var chip = document.createElement('span');
+              chip.className = 'chip';
+              chip.style.background = s.hex;
+              li.appendChild(chip);
+              li.appendChild(document.createTextNode(s.hex + ' — ' + s.oklch));
+              ul.appendChild(li);
+            });
+          }
+        });
+      }
+    </script>
+  </body>
+</html>

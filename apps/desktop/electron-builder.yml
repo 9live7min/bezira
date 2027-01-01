@@ -1,0 +1,57 @@
+appId: com.bezira.studio
+productName: Bezira
+directories:
+  output: release
+asar: true
+asarUnpack:
+  - "**/*.node"
+  - "**/*.dll"
+  - "**/*.wasm"
+  - "**/packages/mcp-server/dist/**"
+  - "**/node_modules/@vector/mcp-server/dist/**"
+  - "**/node_modules/@napi-rs/**"
+  - "**/node_modules/sharp/**"
+  - "**/node_modules/@img/**"
+  - "**/node_modules/detect-libc/**"
+  - "**/node_modules/semver/**"
+  - "**/node_modules/pathkit-wasm/**"
+  - "**/node_modules/quickjs-emscripten/**"
+  - "**/node_modules/quickjs-emscripten-core/**"
+  - "**/node_modules/@jitl/**"
+  - "**/node_modules/pdfjs-dist/**"
+  - "**/plugins/*/dist/**"
+  - "**/plugins/*/vector-plugin.json"
+  - "**/plugins/*/ui/**"
+files:
+  - dist/**/*
+  - "!dist/__tests__/**"
+  - package.json
+  - from: release/.staged-deps/node_modules
+    to: node_modules
+extraResources:
+  - from: ../web/dist-web
+    to: web
+  - from: ../../plugins
+    to: plugins
+    filter:
+      - "*/dist/**"
+      - "*/vector-plugin.json"
+      - "*/ui/**"
+  - from: release/.staged-mcp
+    to: packages/mcp-server/dist
+  - from: build/icon.png
+    to: build/icon.png
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
